@@ -1,0 +1,119 @@
+:root {
+    --bg-color: #0f172a;
+    --card-bg: #1e293b;
+    --text-main: #f8fafc;
+    --text-dim: #94a3b8;
+    --accent: #6366f1; /* Indigo */
+    --accent-hover: #4f46e5;
+    --danger: #ef4444;
+    --success: #10b981;
+    --border: #334155;
+}
+
+body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+    margin: 0;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+}
+
+h1 { margin-bottom: 5px; font-size: 2rem; }
+.subtitle { color: var(--text-dim); margin-bottom: 30px; }
+
+.calculator-card {
+    background: var(--card-bg);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+th {
+    text-align: left;
+    color: var(--text-dim);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    padding-bottom: 10px;
+}
+
+td { padding: 10px 5px; }
+
+/* Inputs */
+select, input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+    background: #0f172a;
+    color: white;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+select:focus, input:focus {
+    outline: 2px solid var(--accent);
+    border-color: transparent;
+}
+
+/* Buttons */
+.controls {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+button {
+    padding: 12px 20px;
+    border-radius: 8px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-primary { background: var(--accent); color: white; flex: 2; }
+.btn-primary:hover { background: var(--accent-hover); }
+
+.btn-secondary { background: #334155; color: white; flex: 1; }
+.btn-secondary:hover { background: #475569; }
+
+.btn-danger { background: transparent; color: var(--danger); border: 1px solid var(--danger); }
+.btn-danger:hover { background: var(--danger); color: white; }
+
+.remove-btn {
+    color: var(--text-dim);
+    background: none;
+    font-size: 1.5rem;
+    padding: 0 10px;
+}
+.remove-btn:hover { color: var(--danger); }
+
+/* Results */
+.result-card {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid var(--accent);
+    animation: slideUp 0.4s ease-out;
+}
+
+.hidden { display: none; }
+
+.gpa-display {
+    display: flex;
