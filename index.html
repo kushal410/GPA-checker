@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro GPA Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>GPA Calculator</h1>
+        <p class="subtitle">Enter your courses and credits below</p>
+
+        <div class="calculator-card">
+            <table id="gpa-table">
+                <thead>
+                    <tr>
+                        <th>Grade</th>
+                        <th>Credit Hours</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody id="course-list">
+                    <!-- Rows will be added here by JavaScript -->
+                </tbody>
+            </table>
+
+            <div class="controls">
+                <button id="add-course" class="btn-secondary">+ Add Course</button>
+                <button id="calculate-btn" class="btn-primary">Calculate GPA</button>
+                <button id="reset-btn" class="btn-danger">Reset</button>
+            </div>
+        </div>
+
+        <div id="result-container" class="result-card hidden">
+            <h3>Your Result</h3>
+            <div class="gpa-display">
+                <span id="gpa-value">0.00</span>
+                <small>GPA</small>
+            </div>
+            <p id="stats-text"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
